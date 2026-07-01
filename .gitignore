@@ -1,0 +1,9 @@
+node_modules
+dist
+.qodo/
+output
+output-*/
+outputs
+outputs-*/
+coverage
+*.log
